@@ -1,0 +1,62 @@
+﻿Model,Alt Küme,Parametreler,CV MAE,CV MAE SS,Seçildi
+DummyRegressor,Referans,{},3048.457017742008,18.237070268055565,True
+Decision Tree,Tüm Öznitelikler,"{""max_depth"": 8, ""min_samples_leaf"": 1}",411.42078604347927,5.979771919189683,False
+Decision Tree,Tüm Öznitelikler,"{""max_depth"": 8, ""min_samples_leaf"": 5}",409.34533966921765,5.264701536275723,False
+Decision Tree,Tüm Öznitelikler,"{""max_depth"": 12, ""min_samples_leaf"": 1}",326.5380647266082,5.819225254842249,False
+Decision Tree,Tüm Öznitelikler,"{""max_depth"": 12, ""min_samples_leaf"": 5}",323.94691281189927,4.585845261915228,True
+Decision Tree,Tüm Öznitelikler,"{""max_depth"": 16, ""min_samples_leaf"": 1}",346.0754249771996,5.577684203001708,False
+Decision Tree,Tüm Öznitelikler,"{""max_depth"": 16, ""min_samples_leaf"": 5}",326.97311672240056,3.9090236279728536,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 8, ""min_samples_leaf"": 1, ""selector__max_features"": 5}",554.0601686271887,11.937921317477215,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 8, ""min_samples_leaf"": 1, ""selector__max_features"": 7}",411.1655038366357,6.035074510356649,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 8, ""min_samples_leaf"": 5, ""selector__max_features"": 5}",552.9452729861757,11.663904550768052,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 8, ""min_samples_leaf"": 5, ""selector__max_features"": 7}",409.04434391972234,5.336192004720899,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 12, ""min_samples_leaf"": 1, ""selector__max_features"": 5}",566.3921524476195,9.048235939258376,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 12, ""min_samples_leaf"": 1, ""selector__max_features"": 7}",324.75663142946206,4.94920624740118,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 12, ""min_samples_leaf"": 5, ""selector__max_features"": 5}",558.0634094434463,11.25801920881564,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 12, ""min_samples_leaf"": 5, ""selector__max_features"": 7}",321.83827324139185,2.354377004032772,True
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""min_samples_leaf"": 1, ""selector__max_features"": 5}",628.8715897902209,9.231954226804824,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""min_samples_leaf"": 1, ""selector__max_features"": 7}",344.9999150059466,8.22750795017287,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""min_samples_leaf"": 5, ""selector__max_features"": 5}",585.6038272165537,6.963891991049911,False
+Decision Tree,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""min_samples_leaf"": 5, ""selector__max_features"": 7}",324.3795647750663,5.042995368244043,False
+k-NN,Tüm Öznitelikler,"{""n_neighbors"": 5, ""weights"": ""uniform""}",390.81017122738166,5.830447715926778,False
+k-NN,Tüm Öznitelikler,"{""n_neighbors"": 5, ""weights"": ""distance""}",369.6160956625464,4.294191695074049,False
+k-NN,Tüm Öznitelikler,"{""n_neighbors"": 10, ""weights"": ""uniform""}",387.5686333105484,6.772084492321977,False
+k-NN,Tüm Öznitelikler,"{""n_neighbors"": 10, ""weights"": ""distance""}",363.4964517765898,5.5408304879632135,True
+k-NN,Tüm Öznitelikler,"{""n_neighbors"": 20, ""weights"": ""uniform""}",394.99732269312506,8.374314176263109,False
+k-NN,Tüm Öznitelikler,"{""n_neighbors"": 20, ""weights"": ""distance""}",369.35264033644904,7.133935688340517,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 5, ""weights"": ""uniform"", ""selector__max_features"": 5}",555.1246243480427,12.36674229171267,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 5, ""weights"": ""uniform"", ""selector__max_features"": 7}",317.726496346619,6.082201127840209,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 5, ""weights"": ""distance"", ""selector__max_features"": 5}",559.8051128027757,12.783761453517164,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 5, ""weights"": ""distance"", ""selector__max_features"": 7}",306.65244015803216,5.736002364535855,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 10, ""weights"": ""uniform"", ""selector__max_features"": 5}",537.5223223838715,12.592653797499882,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 10, ""weights"": ""uniform"", ""selector__max_features"": 7}",323.86658439571,5.928186569176708,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 10, ""weights"": ""distance"", ""selector__max_features"": 5}",541.3232892148405,13.16309494467359,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 10, ""weights"": ""distance"", ""selector__max_features"": 7}",305.03655611708245,5.8160990699005595,True
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 20, ""weights"": ""uniform"", ""selector__max_features"": 5}",531.2931356902137,13.664575839632956,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 20, ""weights"": ""uniform"", ""selector__max_features"": 7}",340.635496661805,6.8224305227475925,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 20, ""weights"": ""distance"", ""selector__max_features"": 5}",533.8865703137237,13.692711840553148,False
+k-NN,Gömülü (Extra Trees önemi),"{""n_neighbors"": 20, ""weights"": ""distance"", ""selector__max_features"": 7}",310.7241716871053,6.5346100080656555,False
+Random Forest,Tüm Öznitelikler,"{""max_depth"": 16, ""max_features"": 0.7, ""n_estimators"": 100}",271.8732366221569,4.7506767893431014,False
+Random Forest,Tüm Öznitelikler,"{""max_depth"": 16, ""max_features"": 1.0, ""n_estimators"": 100}",274.3487122687362,3.9867948517156266,False
+Random Forest,Tüm Öznitelikler,"{""max_depth"": 22, ""max_features"": 0.7, ""n_estimators"": 100}",271.78625406614526,5.094049402733637,True
+Random Forest,Tüm Öznitelikler,"{""max_depth"": 22, ""max_features"": 1.0, ""n_estimators"": 100}",274.53606548117244,3.686967907369656,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 5}",532.1606334917329,11.470452166454756,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 7}",274.7199713954193,5.233263447292191,True
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 5}",536.2164675693991,11.463136047710458,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 7}",276.9312267543984,4.368063177649739,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 22, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 5}",542.8593358526734,10.883278961793634,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 22, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 7}",275.892730708399,5.055722052566783,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 22, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 5}",547.930855248332,10.61492246657072,False
+Random Forest,Gömülü (Extra Trees önemi),"{""max_depth"": 22, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 7}",278.809956489184,4.353270751608984,False
+Extra Trees,Tüm Öznitelikler,"{""max_depth"": 16, ""max_features"": 0.7, ""n_estimators"": 100}",271.7517905942303,6.335532984275052,False
+Extra Trees,Tüm Öznitelikler,"{""max_depth"": 16, ""max_features"": 1.0, ""n_estimators"": 100}",269.450225388113,5.59710806725867,True
+Extra Trees,Tüm Öznitelikler,"{""max_depth"": null, ""max_features"": 0.7, ""n_estimators"": 100}",270.495539205213,5.044082753285111,False
+Extra Trees,Tüm Öznitelikler,"{""max_depth"": null, ""max_features"": 1.0, ""n_estimators"": 100}",271.17580857041156,4.926022365547219,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 5}",527.2715847437578,13.654191107657507,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 7}",276.20005928324974,5.160034665307321,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 5}",528.7518999272834,13.267437141337432,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": 16, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 7}",272.38903865782083,4.949461797883248,True
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": null, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 5}",554.4637699823663,11.65865324708294,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": null, ""max_features"": 0.7, ""n_estimators"": 100, ""selector__max_features"": 7}",276.8140514623198,5.451094456302506,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": null, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 5}",561.3836252707617,10.922743780072636,False
+Extra Trees,Gömülü (Extra Trees önemi),"{""max_depth"": null, ""max_features"": 1.0, ""n_estimators"": 100, ""selector__max_features"": 7}",278.92077427377393,5.429650018996131,False
