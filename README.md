@@ -106,6 +106,6 @@ Model dosyaları (`.joblib`) boyutları nedeniyle depoya konmamıştır; not def
 
 ## Sunum
 
-- **YouTube:** [eklenecek]
+- **YouTube:** https://youtu.be/j_VYeaj91Bk?si=LFPPiZipLx_tbvR4
 - **Sunum dosyası:** `YoumnaHawaj_22040301162_Dioriel_FET445_Presentation.pptx`
 - **Video dosyası:** `YoumnaHawaj_22040301162_Dioriel_FET445_Presentation.mp4` (< 100 MB)
