@@ -44,10 +44,10 @@ Bir elmasın satış fiyatı (USD), dokuz gözlemlenebilir özelliğinden (carat
 ```
 dioriel-fet445/
 ├── README.md, requirements.txt
-├── YoumnaHawaj_22040301162_Dioriel_FET445_ProjectReport.pdf     final raporu
-├── YoumnaHawaj_22040301162_Dioriel_FET445_Presentation.pptx     sunum dosyası
-├── YoumnaHawaj_22040301162_Dioriel_FET445_Presentation.mp4      sunum videosu
-├── *_ProjectOutline.pdf                                          proje önerisi (iki üye)
+├── AssiaAboShar_23040301135_Dioriel_FET445_ProjectReport.pdf    final raporu
+├── AssiaAboShar_23040301135_Dioriel_FET445_Presentation.pptx    sunum dosyası
+├── AssiaAboShar_23040301135_Dioriel_FET445_Presentation.mp4     sunum videosu
+├── *_ProjectOutline.pdf                                         proje önerisi (iki üye)
 ├── 00_Shared/
 │   ├── Dioriel_Split_Plan.csv             ortak eğitim/test bölmesi + 5 CV katı (row_hash ile)
 │   └── Dioriel_Team_Comparison.(md|csv)   ekip karşılaştırma tablosu
